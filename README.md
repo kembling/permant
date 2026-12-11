@@ -27,7 +27,7 @@ A full-stack to-do list where tasks are saved in a PostgreSQL database, so they 
 
 1. **Clone and install**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/kembling/permant.git
    cd permant
    npm install
    ```
